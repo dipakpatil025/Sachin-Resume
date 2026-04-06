@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Sachin Vasudev Patil – Resume</title>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --ink: #1a1a2e;
+    --accent: #16213e;
+    --rule: #c8a96e;
+    --muted: #5c5f6e;
+    --bg: #faf9f7;
+    --card: #ffffff;
+    --tag-bg: #f0ece4;
+    --tag-fg: #16213e;
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 13.5px;
+    line-height: 1.65;
+    padding: 40px 20px;
+  }
+
+  .page {
+    max-width: 820px;
+    margin: 0 auto;
+    background: var(--card);
+    box-shadow: 0 4px 32px rgba(0,0,0,0.08);
+    border-top: 5px solid var(--rule);
+    padding: 52px 56px 56px;
+  }
+
+  /* ── HEADER ── */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+    padding-bottom: 28px;
+    border-bottom: 1.5px solid #e8e4db;
+  }
+
+  .header-left h1 {
+    font-family: 'EB Garamond', serif;
+    font-size: 34px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: var(--accent);
+    line-height: 1.15;
+  }
+
+  .header-left .tagline {
+    font-size: 12.5px;
+    color: var(--rule);
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-top: 4px;
+  }
+
+  .header-right {
+    text-align: right;
+    font-size: 12.5px;
+    color: var(--muted);
+    line-height: 1.85;
+  }
+
+  .header-right a {
+    color: var(--muted);
+    text-decoration: none;
+  }
+
+  .header-right a:hover { color: var(--rule); }
+
+  /* ── SECTIONS ── */
+  section { margin-top: 30px; }
+
+  .section-title {
+    font-family: 'EB Garamond', serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--rule);
+    border-bottom: 1px solid #e8e4db;
+    padding-bottom: 6px;
+    margin-bottom: 16px;
+  }
+
+  /* ── SUMMARY ── */
+  .summary p {
+    color: var(--muted);
+    font-size: 13.5px;
+    max-width: 680px;
+    line-height: 1.75;
+  }
+
+  /* ── EXPERIENCE / EDUCATION ENTRIES ── */
+  .entry { margin-bottom: 20px; }
+  .entry:last-child { margin-bottom: 0; }
+
+  .entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .entry-title {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--ink);
+  }
+
+  .entry-meta {
+    font-size: 12px;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  .entry-sub {
+    font-size: 12.5px;
+    color: var(--rule);
+    font-weight: 500;
+    margin-bottom: 6px;
+  }
+
+  .entry ul {
+    padding-left: 16px;
+    margin-top: 6px;
+  }
+
+  .entry ul li {
+    font-size: 13px;
+    color: #3d3f52;
+    margin-bottom: 4px;
+    line-height: 1.6;
+    list-style: none;
+    position: relative;
+    padding-left: 14px;
+  }
+
+  .entry ul li::before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: var(--rule);
+    font-size: 10px;
+    top: 2px;
+  }
+
+  /* ── PROJECTS ── */
+  .project-entry { margin-bottom: 16px; }
+  .project-entry .project-name {
+    font-weight: 600;
+    font-size: 13.5px;
+    color: var(--ink);
+  }
+  .project-entry .project-desc {
+    font-size: 13px;
+    color: #3d3f52;
+    margin-top: 3px;
+    line-height: 1.6;
+  }
+
+  /* ── SKILLS ── */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 32px;
+  }
+
+  .skill-group {}
+  .skill-label {
+    font-size: 11.5px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--ink);
+    margin-bottom: 6px;
+  }
+
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .tag {
+    background: var(--tag-bg);
+    color: var(--tag-fg);
+    padding: 3px 10px;
+    border-radius: 3px;
+    font-size: 11.5px;
+    font-weight: 400;
+  }
+
+  /* ── CERTS ── */
+  .cert-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px 32px;
+  }
+
+  .cert-item {
+    font-size: 13px;
+    color: #3d3f52;
+    padding-left: 14px;
+    position: relative;
+  }
+
+  .cert-item::before {
+    content: "✦";
+    position: absolute;
+    left: 0;
+    color: var(--rule);
+    font-size: 9px;
+    top: 3px;
+  }
+
+  /* ── LEADERSHIP ROW ── */
+  .leadership-row {
+    display: flex;
+    gap: 10px;
+    align-items: baseline;
+    flex-wrap: wrap;
+  }
+  .leadership-row .role {
+    font-weight: 600;
+    font-size: 13.5px;
+    color: var(--ink);
+  }
+  .leadership-row .org {
+    font-size: 12.5px;
+    color: var(--rule);
+  }
+  .leadership-desc {
+    font-size: 13px;
+    color: #3d3f52;
+    margin-top: 4px;
+    line-height: 1.6;
+    padding-left: 14px;
+    position: relative;
+  }
+  .leadership-desc::before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: var(--rule);
+    font-size: 10px;
+    top: 3px;
+  }
+
+  @media print {
+    body { padding: 0; background: #fff; }
+    .page { box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-left">
+      <h1>Sachin Vasudev Patil</h1>
+      <div class="tagline">MBA · Marketing Management &amp; Business Analytics</div>
+    </div>
+    <div class="header-right">
+      +91-7420890368<br/>
+      <a href="mailto:sachin.patil@indirauniversity.edu.in">sachin.patil@indirauniversity.edu.in</a><br/>
+      Pune, Maharashtra, India – 411033
+    </div>
+  </header>
+
+  <!-- SUMMARY -->
+  <section class="summary">
+    <div class="section-title">Professional Summary</div>
+    <p>
+      Results-oriented MBA candidate (Marketing Management &amp; Business Analytics) with hands-on experience in primary market research, consumer insight collection, and field data analysis in the agri-input sector. Proven ability to engage stakeholders, synthesize field data into actionable intelligence, and communicate findings to decision-makers. Combines an agri-science foundation with digital marketing acumen to bridge rural market dynamics and data-driven brand strategy. Seeking roles in market research, brand management, or digital marketing where analytical thinking and consumer-centric communication drive business impact.
+    </p>
+  </section>
+
+  <!-- EDUCATION -->
+  <section>
+    <div class="section-title">Education</div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Master of Business Administration (MBA)</span>
+        <span class="entry-meta">2025 – 2027 (Pursuing)</span>
+      </div>
+      <div class="entry-sub">School of Business, Indira University, Pune</div>
+      <ul>
+        <li>Specialization: Marketing Management &amp; Business Analytics</li>
+        <li>Relevant coursework: Consumer Behaviour, Marketing Research, Digital Marketing Strategy, Business Statistics</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">B.Sc. Agriculture (Full Time)</span>
+        <span class="entry-meta">2020 – 2024 | CGPA: 7.68 / 10</span>
+      </div>
+      <div class="entry-sub">KK Wagh College of Agriculture, Nashik</div>
+      <ul>
+        <li>Specialized modules in horticulture, agri-inputs, and sustainable farming practices</li>
+        <li>Created digital content for horticulture module activities; led sustainable agriculture awareness campaign</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section>
+    <div class="section-title">Internship Experience</div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Market Research Executive</span>
+        <span class="entry-meta">Nov 2025 – Dec 2025</span>
+      </div>
+      <div class="entry-sub">Agirsearch India Pvt. Ltd. | Fertilizers &amp; Pesticides Sector</div>
+      <ul>
+        <li>Conducted primary field research across target geographies, collecting product usage data and consumer insights from farmers and agri-retailers</li>
+        <li>Executed structured consumer interviews and surveys, aggregating responses into actionable market intelligence reports for client stakeholders</li>
+        <li>Identified key purchase drivers and seasonal demand patterns in the fertilizer/pesticide category through qualitative and quantitative data collection</li>
+        <li>Presented field findings to the internal team, demonstrating strong communication and public speaking skills in a professional research setting</li>
+        <li>Collaborated with senior analysts to support market segmentation and competitive landscape mapping</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section>
+    <div class="section-title">Academic Projects</div>
+
+    <div class="project-entry">
+      <div class="project-name">Sustainable Agriculture Awareness Campaign <span style="font-weight:400;color:var(--muted);font-size:12px;">| Group Project, B.Sc. Agriculture</span></div>
+      <div class="project-desc">Designed and co-led a multi-stage campus awareness campaign on eco-friendly farming practices and environmental sustainability; coordinated team of 8, developed campaign messaging, and presented outcomes to faculty panel.</div>
+    </div>
+
+    <div class="project-entry">
+      <div class="project-name">Digital Content Creation – Horticulture Module <span style="font-weight:400;color:var(--muted);font-size:12px;">| Individual, B.Sc. Agriculture</span></div>
+      <div class="project-desc">Produced and curated digital content (infographics, short-form videos) for horticulture module activities using Canva and PicsArt, improving information dissemination and student engagement for module coursework.</div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section>
+    <div class="section-title">Skills</div>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <div class="skill-label">Marketing &amp; Research</div>
+        <div class="tags">
+          <span class="tag">Market Research</span>
+          <span class="tag">Consumer Insights</span>
+          <span class="tag">Primary Research</span>
+          <span class="tag">Competitive Analysis</span>
+          <span class="tag">Brand Awareness</span>
+          <span class="tag">Social Media Marketing</span>
+          <span class="tag">Digital Marketing</span>
+          <span class="tag">SEO Fundamentals</span>
+          <span class="tag">Content Marketing</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-label">Tools &amp; Technology</div>
+        <div class="tags">
+          <span class="tag">Canva</span>
+          <span class="tag">PicsArt</span>
+          <span class="tag">VN (Video Editing)</span>
+          <span class="tag">MS Office (Word, PowerPoint, Excel)</span>
+          <span class="tag">Google Analytics (Basic)</span>
+        </div>
+      </div>
+      <div class="skill-group" style="margin-top:10px;">
+        <div class="skill-label">Business &amp; Analytics</div>
+        <div class="tags">
+          <span class="tag">Data Collection &amp; Analysis</span>
+          <span class="tag">Market Segmentation</span>
+          <span class="tag">Business Presentation</span>
+          <span class="tag">Report Writing</span>
+          <span class="tag">Strategic Thinking</span>
+        </div>
+      </div>
+      <div class="skill-group" style="margin-top:10px;">
+        <div class="skill-label">Soft Skills</div>
+        <div class="tags">
+          <span class="tag">Communication</span>
+          <span class="tag">Public Speaking</span>
+          <span class="tag">Leadership</span>
+          <span class="tag">Team Collaboration</span>
+          <span class="tag">Creative Thinking</span>
+          <span class="tag">Stakeholder Engagement</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section>
+    <div class="section-title">Certifications &amp; Achievements</div>
+    <div class="cert-list">
+      <div class="cert-item">Professional Communication Foundation</div>
+      <div class="cert-item">Digital Marketing Foundation</div>
+      <div class="cert-item">SEO Foundation Certification</div>
+      <div class="cert-item">District Level Cricket – Runners Up</div>
+    </div>
+  </section>
+
+  <!-- LEADERSHIP -->
+  <section>
+    <div class="section-title">Leadership &amp; Co-Curricular</div>
+
+    <div style="margin-bottom:12px;">
+      <div class="leadership-row">
+        <span class="role">Head Boy</span>
+        <span class="org">Pankaj Global Public School &nbsp;|&nbsp; 2015–2016</span>
+      </div>
+      <div class="leadership-desc">
+        Led school-wide student governance; managed events, assemblies, and inter-department student coordination for a student body of 600+
+      </div>
+    </div>
+
+    <div style="margin-bottom:12px;">
+      <div class="leadership-row">
+        <span class="role">Volunteer</span>
+        <span class="org">Cancer Awareness &amp; Fundraising Campaign</span>
+      </div>
+      <div class="leadership-desc">
+        Mobilized community participation and supported fundraising logistics, demonstrating civic engagement and stakeholder communication
+      </div>
+    </div>
+
+    <div>
+      <div class="leadership-row">
+        <span class="role">Member</span>
+        <span class="org">Wildlife Club &nbsp;|&nbsp; School Representative – Cricket &amp; Football</span>
+      </div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
